@@ -1,0 +1,1 @@
+This Wiki tracks firmware changes needed for Arch Linux ARM to support the project.
